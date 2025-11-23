@@ -1,0 +1,17 @@
+:root {
+    --primary: #00eaff;
+    --secondary: #8f00ff;
+    --accent: #00c6ff;
+    --dark: #0d0d0f;
+    --card-bg: rgba(255,255,255,0.05);
+    --card-border: rgba(255,255,255,0.1);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Poppins",sans-serif;background:var(--dark);color:#fff;overflow-x:hidden;min-height:100vh;
+    background-image: radial-gradient(circle at 10% 20%, rgba(0,234,255,0.05) 0%, transparent 20%), radial-gradient(circle at 90% 80%, rgba(143,0,255,0.05) 0%, transparent 20%);
+}
+.header{ text-align:center; padding:25px 10px; font-size:32px; font-weight:700; background:linear-gradient(90deg, var(--primary), var(--secondary)); -webkit-background-clip:text; color:transparent; position:relative; overflow:hidden; }
+.header::after{ content:"VERSION 2.0"; position:absolute; top:5px; right:5px; font-size:12px; color:var(--primary); background:rgba(0,0,0,0.3); padding:2px 6px; border-radius:4px; }
+#controlToggle{ position:absolute; top:5px; left:5px; width:20px; height:20px; background:var(--primary); border-radius:50%; cursor:pointer; border:1px solid #fff; }
+
+/* (tout le reste du CSS reste identique à ton code, entier) */
